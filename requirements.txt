@@ -1,0 +1,5 @@
+# No external dependencies required.
+# The generate_schematic.py script uses only Python standard library.
+# 
+# Optional (for advanced schematic manipulation):
+# kicad-sch-api>=0.5.6
